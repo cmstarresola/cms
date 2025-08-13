@@ -1,0 +1,13 @@
+{
+  "name": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "web": "node web.mjs",
+    "android": "node adroid.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+}
